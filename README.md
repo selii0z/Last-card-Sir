@@ -2,14 +2,17 @@
 
 Un jeu de cartes cosy pour Android, seul contre des bots ou en ligne de 2 à 5 joueurs.
 
-**[Télécharger la version 2.1](https://raw.githubusercontent.com/selii0z/Last-card-Sir/main/Last-Card-Sir-2.1.apk)**
+**[Télécharger la version 2.2](https://raw.githubusercontent.com/selii0z/Last-card-Sir/main/Last-Card-Sir-2.2.apk)**
 
 Ensuite, le jeu se met à jour tout seul : un bouton apparaît sur l'accueil dès qu'une nouvelle version est prête.
 
 ## Nouveautés
 
-- Les cinq paysages se couvrent de neige pendant les soirées d'hiver, de jour comme de nuit
-- Première mise à jour installée directement depuis le jeu
+- Image à la pleine définition de l'écran : bords lisses, ombres douces, vrais reflets sur la table
+- Personnages et fauteuils tout en rondeur, et plus qu'un seul sourire
+- Jeu plus fluide : le décor est peint une fois, seules les choses qui bougent sont redessinées
+- 7 Sorcières (−7), 2 Trésors (+20), et 3 exemplaires de chaque carte spéciale
+- Nouveaux messages et nouvelles réactions pour jouer entre amis
 
 ## Crédits
 

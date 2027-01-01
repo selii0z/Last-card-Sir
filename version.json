@@ -1,9 +1,12 @@
 {
-  "version": "2.1",
-  "fichier": "Last-Card-Sir-2.1.apk",
-  "taille": 9223782,
+  "version": "2.2",
+  "fichier": "Last-Card-Sir-2.2.apk",
+  "taille": 9227878,
   "nouveautes": [
-    "Les cinq paysages se couvrent de neige pendant les soirées d'hiver, de jour comme de nuit",
-    "Première mise à jour installée directement depuis le jeu"
+    "Image à la pleine définition de l'écran : bords lisses, ombres douces, vrais reflets sur la table",
+    "Personnages et fauteuils tout en rondeur, et plus qu'un seul sourire",
+    "Jeu plus fluide : le décor est peint une fois, seules les choses qui bougent sont redessinées",
+    "7 Sorcières (−7), 2 Trésors (+20), et 3 exemplaires de chaque carte spéciale",
+    "Nouveaux messages et nouvelles réactions pour jouer entre amis"
   ]
 }
