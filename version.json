@@ -1,13 +1,9 @@
 {
-  "version": "2.0",
-  "fichier": "Last-Card-Sir-2.0.apk",
-  "taille": 6182994,
+  "version": "2.1",
+  "fichier": "Last-Card-Sir-2.1.apk",
+  "taille": 9223782,
   "nouveautes": [
-    "Nouveau nom, nouveau logo, nouvel écran de chargement et nouvelle icône",
-    "Cinq paysages en haute définition par la fenêtre : forêt, ville, montagne, bord de mer, campagne",
-    "Chaque paysage de jour, au coucher du soleil et de nuit",
-    "Entrée avec Google (progression sauvegardée en ligne) ou en invité avec un pseudo",
-    "Parties en ligne de 2 à 5 joueurs et mots doux",
-    "Les mises à jour se font maintenant directement dans le jeu"
+    "Les cinq paysages se couvrent de neige pendant les soirées d'hiver, de jour comme de nuit",
+    "Première mise à jour installée directement depuis le jeu"
   ]
 }

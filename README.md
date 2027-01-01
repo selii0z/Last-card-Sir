@@ -2,18 +2,14 @@
 
 Un jeu de cartes cosy pour Android, seul contre des bots ou en ligne de 2 à 5 joueurs.
 
-**[Télécharger la version 2.0](https://raw.githubusercontent.com/selii0z/Last-card-Sir/main/Last-Card-Sir-2.0.apk)**
+**[Télécharger la version 2.1](https://raw.githubusercontent.com/selii0z/Last-card-Sir/main/Last-Card-Sir-2.1.apk)**
 
 Ensuite, le jeu se met à jour tout seul : un bouton apparaît sur l'accueil dès qu'une nouvelle version est prête.
 
 ## Nouveautés
 
-- Nouveau nom, nouveau logo, nouvel écran de chargement et nouvelle icône
-- Cinq paysages en haute définition par la fenêtre : forêt, ville, montagne, bord de mer, campagne
-- Chaque paysage de jour, au coucher du soleil et de nuit
-- Entrée avec Google (progression sauvegardée en ligne) ou en invité avec un pseudo
-- Parties en ligne de 2 à 5 joueurs et mots doux
-- Les mises à jour se font maintenant directement dans le jeu
+- Les cinq paysages se couvrent de neige pendant les soirées d'hiver, de jour comme de nuit
+- Première mise à jour installée directement depuis le jeu
 
 ## Crédits
 
